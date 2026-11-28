@@ -106,26 +106,7 @@ Tool: Power BI
 
 "View Repository" (YOUR_GLOBAL_TRADE_REPOSITORY_URL)
 
-</details>📊 PROJECT 03 — OPERATIONAL INSIGHTS
-
-Daikibo Telemetry Analysis | Tableau
-
-Business challenge: Identifying factories and machine types with the highest downtime.
-
-- Analyzed machine telemetry data.
-- Examined unhealthy machine statuses.
-- Created factory-wise downtime visualization.
-- Created device-type downtime visualization.
-- Used interactive filters to explore operational performance.
-
-<details>
-<summary>🔍 Explore the project details</summary>Project experience: Deloitte Data Analytics Job Simulation – Forage.
-
-Tool: Tableau
-
-"View Repository" (YOUR_TABLEAU_REPOSITORY_URL)
-
-</details>🗄️ PROJECT 04 — SQL DATA EXPLORATION
+</details>🗄️ PROJECT 03 — SQL DATA EXPLORATION
 
 Business Data Analysis | SQL
 
