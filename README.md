@@ -81,7 +81,7 @@ Business challenge: Understanding sales performance, profitability and product t
 
 Tools: Microsoft Excel
 
-"View Repository" (YOUR_EXCEL_REPOSITORY_URL)
+"View Repository" (https://github.com/rajshreeisave26/Retail-Sales-Analysis-Dashboard)
 
 </details>🌍 PROJECT 02 — GLOBAL TRADE 360°
 
