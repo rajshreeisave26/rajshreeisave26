@@ -83,7 +83,31 @@ Tools: Microsoft Excel
 
 "View Repository" (https://github.com/rajshreeisave26/Retail-Sales-Analysis-Dashboard)
 
-</details>🌍 PROJECT 02 — GLOBAL TRADE 360°
+</details>🌍 PROJECT 02.🚀 SPACE MISSION ANALYTICS
+
+Excel | Data Analysis | Interactive Dashboard
+
+Exploring space mission data to uncover mission performance, success rates, investment and operational trends.
+
+What I Worked On:
+
+- Data analysis and exploration
+- PivotTables and KPI calculations
+- Mission success rate analysis
+- Cost, fuel and payload analysis
+- Interactive Excel dashboard
+
+Key Insights:
+
+- 500 total missions analyzed
+- 92.62% average success rate
+- 100% highest mission success rate
+
+Tools: Microsoft Excel
+
+🔗 "View Project on GitHub →" (https://github.com/rajshreeisave26/space-missions-project)
+
+</details>🌍 PROJECT 03 — GLOBAL TRADE 360°
 
 International Trade Intelligence | Power BI
 
