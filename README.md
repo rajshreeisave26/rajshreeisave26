@@ -130,7 +130,24 @@ Tool: Power BI
 
 "View Repository" (YOUR_GLOBAL_TRADE_REPOSITORY_URL)
 
-</details>🗄️ PROJECT 03 — SQL DATA EXPLORATION
+### 🏦 PROJECT 04 — CREDIT RISK ANALYSIS
+
+**Consumer Loan Portfolio & Credit Risk Dashboard | Tableau**
+
+An interactive Tableau dashboard designed to analyze consumer loan performance, identify credit risk patterns and explore historical loan defaults.
+
+**Key Features:**
+- Loan portfolio KPI analysis
+- Credit score and DTI risk segmentation
+- Default rate and age-based trend analysis
+- Interactive Credit Policy Simulator
+- Parameter-based scenario analysis
+
+**Tools:** Tableau Desktop, Microsoft Excel
+
+🔗 [View Project on GitHub](https://github.com/rajshreeisave26/Credit-Risk-Analysis-Tableau)
+
+</details>🗄️ PROJECT 05 — SQL DATA EXPLORATION
 
 Business Data Analysis | SQL
 
